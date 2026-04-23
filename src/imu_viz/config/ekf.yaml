@@ -1,0 +1,22 @@
+ekf_filter_node:
+  ros__parameters:
+    frequency: 30.0
+    sensor_timeout: 0.1
+    two_d_mode: false
+    publish_tf: true
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_footprint
+    world_frame: odom
+
+    # Config for IMU: [x, y, z, roll, pitch, yaw, vx, vy, vz, vroll, vpitch, vyaw, ax, ay, az]
+    imu0: /imu/data
+    imu0_config: [false, false, false, # x, y, z position
+                  true,  true,  true,  # orientation
+                  false, false, false, # velocities
+                  true,  true,  true,  # angular velocities
+                  true,  true,  true]  # accelerations
+    imu0_differential: false
+    imu0_relative: true
+    imu0_queue_size: 10
+    imu0_remove_gravitational_acceleration: true

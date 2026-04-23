@@ -1,0 +1,583 @@
+[0.008s] Invoking command in '/home/karthikkrazy/rcvros2/build/micro_ros_agent': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karthikkrazy/rcvros2/src/micro-ros-agent/micro_ros_agent -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karthikkrazy/rcvros2/install/micro_ros_agent
+[0.067s] -- The C compiler identification is GNU 13.3.0
+[0.082s] -- Detecting C compiler ABI info
+[0.195s] -- Detecting C compiler ABI info - done
+[0.209s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.209s] -- Detecting C compile features
+[0.209s] -- Detecting C compile features - done
+[0.274s] -- The CXX compiler identification is GNU 13.3.0
+[0.289s] -- Detecting CXX compiler ABI info
+[0.441s] -- Detecting CXX compiler ABI info - done
+[0.451s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.451s] -- Detecting CXX compile features
+[0.452s] -- Detecting CXX compile features - done
+[0.497s] -- Configuring done (0.5s)
+[0.506s] -- Generating done (0.0s)
+[0.507s] [33mCMake Warning:
+[0.507s]   Manually-specified variables were not used by the project:
+[0.507s] 
+[0.507s]     AMENT_CMAKE_SYMLINK_INSTALL
+[0.507s] 
+[0.507s] [0m
+[0.510s] -- Build files have been written to: /home/karthikkrazy/rcvros2/build/micro_ros_agent
+[0.520s] Invoked command in '/home/karthikkrazy/rcvros2/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karthikkrazy/rcvros2/src/micro-ros-agent/micro_ros_agent -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karthikkrazy/rcvros2/install/micro_ros_agent
+[0.523s] Invoking command in '/home/karthikkrazy/rcvros2/build/micro_ros_agent': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karthikkrazy/rcvros2/build/micro_ros_agent -- -j8 -l8
+[0.603s] [  6%] [34m[1mCreating directories for 'xrceagent'[0m
+[0.648s] [ 12%] [34m[1mPerforming download step (git clone) for 'xrceagent'[0m
+[0.679s] Cloning into 'xrceagent'...
+[308.436s] HEAD is now at 7362281 Release v2.4.3
+[308.493s] [ 18%] [34m[1mPerforming update step for 'xrceagent'[0m
+[308.516s] [ 25%] [34m[1mNo patch step for 'xrceagent'[0m
+[308.540s] [ 31%] [34m[1mPerforming configure step for 'xrceagent'[0m
+[308.547s] loading initial cache file /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/tmp/xrceagent-cache-.cmake
+[308.601s] -- The C compiler identification is GNU 13.3.0
+[308.612s] -- Detecting C compiler ABI info
+[308.691s] -- Detecting C compiler ABI info - done
+[308.699s] -- Check for working C compiler: /usr/bin/cc - skipped
+[308.699s] -- Detecting C compile features
+[308.700s] -- Detecting C compile features - done
+[308.757s] -- The CXX compiler identification is GNU 13.3.0
+[308.769s] -- Detecting CXX compiler ABI info
+[308.865s] -- Detecting CXX compiler ABI info - done
+[308.874s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[308.874s] -- Detecting CXX compile features
+[308.874s] -- Detecting CXX compile features - done
+[308.917s] -- Configuring done (0.4s)
+[308.921s] -- Generating done (0.0s)
+[308.922s] -- Build files have been written to: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build
+[308.947s] [ 37%] [34m[1mPerforming build step for 'xrceagent'[0m
+[308.984s] [  6%] [34m[1mCreating directories for 'spdlog'[0m
+[309.017s] [ 12%] [34m[1mPerforming download step (git clone) for 'spdlog'[0m
+[309.036s] Cloning into 'spdlog'...
+[738.122s] error: RPC failed; curl 92 HTTP/2 stream 5 was not closed cleanly: CANCEL (err 8)
+[738.123s] error: 15373 bytes of body are still expected
+[738.124s] fetch-pack: unexpected disconnect while reading sideband packet
+[738.124s] fatal: early EOF
+[738.127s] fatal: fetch-pack: invalid index-pack output
+[738.141s] Cloning into 'spdlog'...
+[827.595s] -- Had to git clone more than once: 2 times.
+[827.607s] HEAD is now at eb322062 Bump version to 1.9.2
+[828.375s] [ 18%] [34m[1mPerforming update step for 'spdlog'[0m
+[828.412s] [ 25%] [34m[1mNo patch step for 'spdlog'[0m
+[828.444s] [ 31%] [34m[1mPerforming configure step for 'spdlog'[0m
+[828.456s] loading initial cache file /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/spdlog/tmp/spdlog-cache-.cmake
+[828.548s] -- The CXX compiler identification is GNU 13.3.0
+[828.572s] -- Detecting CXX compiler ABI info
+[828.679s] -- Detecting CXX compiler ABI info - done
+[828.689s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[828.689s] -- Detecting CXX compile features
+[828.689s] -- Detecting CXX compile features - done
+[828.690s] -- Build spdlog: 1.9.2
+[828.696s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[828.802s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[828.802s] -- Found Threads: TRUE  
+[828.802s] -- Build type: Release
+[828.803s] -- Generating example(s)
+[828.804s] -- Generating install
+[828.817s] -- Configuring done (0.4s)
+[828.822s] -- Generating done (0.0s)
+[828.823s] -- Build files have been written to: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/spdlog/src/spdlog-build
+[828.841s] [ 37%] [34m[1mPerforming build step for 'spdlog'[0m
+[828.889s] [ 40%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/async.cpp.o[0m
+[828.889s] [ 40%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/cfg.cpp.o[0m
+[828.889s] [ 40%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/color_sinks.cpp.o[0m
+[828.889s] [ 60%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/fmt.cpp.o[0m
+[828.889s] [ 40%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/spdlog.cpp.o[0m
+[828.890s] [ 60%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/stdout_sinks.cpp.o[0m
+[828.891s] [ 70%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/file_sinks.cpp.o[0m
+[845.341s] [ 80%] [32m[1mLinking CXX static library libspdlog.a[0m
+[845.470s] [ 80%] Built target spdlog
+[845.490s] [ 90%] [32mBuilding CXX object example/CMakeFiles/example.dir/example.cpp.o[0m
+[850.539s] [100%] [32m[1mLinking CXX executable example[0m
+[850.641s] [100%] Built target example
+[850.673s] [ 43%] [34m[1mPerforming install step for 'spdlog'[0m
+[850.723s] [ 80%] Built target spdlog
+[850.742s] [100%] Built target example
+[850.764s] [36mInstall the project...[0m
+[850.772s] -- Install configuration: "Release"
+[850.772s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include
+[850.772s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog
+[850.774s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/pattern_formatter.h
+[850.774s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt
+[850.784s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/fmt.h
+[850.784s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bin_to_hex.h
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/xchar.h
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/compile.h
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/chrono.h
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/ostr.h
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/argv.h
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/helpers-inl.h
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/env.h
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/helpers.h
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async.h
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/logger.h
+[850.785s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/formatter.h
+[850.786s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async_logger.h
+[850.786s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/spdlog-inl.h
+[850.786s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/version.h
+[850.786s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/pattern_formatter-inl.h
+[850.786s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/tweakme.h
+[850.786s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks
+[850.786s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/win_eventlog_sink.h
+[850.786s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/base_sink-inl.h
+[850.787s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/wincolor_sink.h
+[850.787s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/rotating_file_sink.h
+[850.787s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/null_sink.h
+[850.787s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_color_sinks-inl.h
+[850.787s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/msvc_sink.h
+[850.787s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_color_sinks.h
+[850.787s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/wincolor_sink-inl.h
+[850.787s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/base_sink.h
+[850.787s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_sinks-inl.h
+[850.787s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_sinks.h
+[850.787s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/android_sink.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/sink-inl.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ostream_sink.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/hourly_file_sink.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/systemd_sink.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ringbuffer_sink.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ansicolor_sink.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/qt_sinks.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ansicolor_sink-inl.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/basic_file_sink.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/syslog_sink.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/dist_sink.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/sink.h
+[850.788s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/basic_file_sink-inl.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/daily_file_sink.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/rotating_file_sink-inl.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/mongo_sink.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/dup_filter_sink.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/tcp_sink.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/logger-inl.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/spdlog.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/common.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async_logger-inl.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/stopwatch.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/registry.h
+[850.789s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/tcp_client.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/backtracer-inl.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/null_mutex.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/file_helper-inl.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/thread_pool.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/windows_include.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg_buffer.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/periodic_worker-inl.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/mpmc_blocking_q.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg-inl.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/registry-inl.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/circular_q.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/periodic_worker.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/backtracer.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/thread_pool-inl.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/os.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/console_globals.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/synchronous_factory.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/tcp_client-windows.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg_buffer-inl.h
+[850.790s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/os-inl.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/file_helper.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/fmt_helper.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fwd.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/common-inl.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/libspdlog.a
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled/
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//args.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//core.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//ostream.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//format.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//xchar.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//locale.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//color.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//format-inl.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//ranges.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//os.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//compile.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//chrono.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//printf.h
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/pkgconfig/spdlog.pc
+[850.791s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigTargets.cmake
+[850.793s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigTargets-release.cmake
+[850.793s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfig.cmake
+[850.793s] -- Installing: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigVersion.cmake
+[850.798s] [ 50%] [34m[1mCompleted 'spdlog'[0m
+[850.836s] [ 50%] Built target spdlog
+[850.861s] [ 56%] [34m[1mCreating directories for 'uagent'[0m
+[850.884s] [ 62%] [34m[1mNo download step for 'uagent'[0m
+[850.906s] [ 68%] [34m[1mNo update step for 'uagent'[0m
+[850.926s] [ 75%] [34m[1mNo patch step for 'uagent'[0m
+[850.947s] [ 81%] [34m[1mPerforming configure step for 'uagent'[0m
+[850.956s] loading initial cache file /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/tmp/uagent-cache-.cmake
+[850.964s] -- Setting build type to 'Release' as none was specified.
+[850.979s] -- Found TinyXML2: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[851.036s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[851.040s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[851.314s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[851.315s] -- Found Threads: TRUE  
+[851.322s] -- Configuring done (0.4s)
+[851.332s] -- Generating done (0.0s)
+[851.332s] -- Build files have been written to: /home/karthikkrazy/rcvros2/build/micro_ros_agent/agent/src/xrceagent-build
+[851.351s] [ 87%] [34m[1mPerforming build step for 'uagent'[0m
+[851.406s] [ 11%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o[0m
+[851.406s] [ 11%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o[0m
+[851.406s] [ 11%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o[0m
+[851.406s] [ 11%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o[0m
+[851.407s] [ 16%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/topic/Topic.cpp.o[0m
+[851.407s] [ 16%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o[0m
+[851.407s] [ 14%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/client/ProxyClient.cpp.o[0m
+[851.407s] [ 19%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/participant/Participant.cpp.o[0m
+[853.753s] [ 21%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o[0m
+[853.805s] [ 23%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o[0m
+[853.955s] [ 26%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o[0m
+[859.525s] [ 28%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o[0m
+[876.803s] [ 30%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o[0m
+[879.527s] [ 33%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o[0m
+[880.873s] [ 35%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o[0m
+[885.937s] [ 38%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o[0m
+[886.143s] [ 40%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o[0m
+[889.929s] [ 42%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o[0m
+[894.001s] [ 45%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o[0m
+[895.013s] [ 47%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o[0m
+[896.024s] [ 50%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o[0m
+[897.037s] [ 52%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o[0m
+[897.945s] [ 54%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o[0m
+[898.694s] [ 57%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o[0m
+[898.945s] [ 59%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o[0m
+[905.206s] [ 61%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o[0m
+[908.446s] [ 64%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o[0m
+[912.778s] [ 66%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o[0m
+[915.589s] [ 69%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o[0m
+[916.187s] [ 71%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o[0m
+[917.487s] [ 73%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/xmlobjects/xmlobjects.cpp.o[0m
+[919.436s] [ 78%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o[0m
+[919.437s] [ 78%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o[0m
+[920.450s] [ 80%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastMiddleware.cpp.o[0m
+[921.464s] [ 83%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o[0m
+[922.480s] [ 85%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o[0m
+[923.497s] [ 88%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o[0m
+[923.855s] [ 90%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o[0m
+[924.757s] [ 92%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSEntities.cpp.o[0m
+[926.644s] [ 95%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSMiddleware.cpp.o[0m
+[927.751s] [ 97%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o[0m
+[937.031s] [100%] [32m[1mLinking CXX shared library libmicroxrcedds_agent.so[0m
+[937.655s] [100%] Built target microxrcedds_agent
+[937.713s] [34m[1mNo install step for 'uagent'[0m
+[937.737s] [34m[1mCompleted 'uagent'[0m
+[937.786s] Built target uagent
+[937.838s] [ 43%] [34m[1mPerforming install step for 'xrceagent'[0m
+[937.944s] [100%] Built target microxrcedds_agent
+[937.961s] [36mInstall the project...[0m
+[937.972s] -- Install configuration: "Release"
+[937.972s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.3
+[937.975s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4
+[937.975s] -- Set non-toolchain portion of runtime path of "/home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.3" to ""
+[937.975s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/libmicroxrcedds_agent.so
+[937.976s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent
+[937.976s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/reader
+[937.976s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/reader/Reader.hpp
+[937.976s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/scheduler
+[937.976s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/scheduler/PacketScheduler.hpp
+[937.976s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/scheduler/Scheduler.hpp
+[937.976s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/requester
+[937.976s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/requester/Requester.hpp
+[937.976s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/participant
+[937.976s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/participant/Participant.hpp
+[937.977s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/topic
+[937.977s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/topic/Topic.hpp
+[937.977s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/AgentInstance.hpp
+[937.977s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/logger
+[937.977s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/logger/Logger.hpp
+[937.977s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/visibility.hpp
+[937.977s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware
+[937.977s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/ced
+[937.977s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedMiddleware.hpp
+[937.978s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedEntities.hpp
+[937.979s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/fast
+[937.979s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastMiddleware.hpp
+[937.979s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastEntities.hpp
+[937.979s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/fastdds
+[937.979s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSEntities.hpp
+[937.979s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSMiddleware.hpp
+[937.979s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/Middleware.hpp
+[937.979s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/utils
+[937.980s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/middleware/utils/Callbacks.hpp
+[937.980s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/datawriter
+[937.980s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/datawriter/DataWriter.hpp
+[937.980s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/Root.hpp
+[937.980s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/replier
+[937.980s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/replier/Replier.hpp
+[937.980s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/subscriber
+[937.980s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/subscriber/Subscriber.hpp
+[937.980s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/Agent.hpp
+[937.980s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/client
+[937.981s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/client/session
+[937.981s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/client/session/stream
+[937.981s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/client/session/stream/OutputStream.hpp
+[937.981s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/client/session/stream/InputStream.hpp
+[937.981s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/client/session/SessionInfo.hpp
+[937.981s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/client/session/Session.hpp
+[937.981s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/client/ProxyClient.hpp
+[937.981s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/processor
+[937.981s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/processor/Processor.hpp
+[937.982s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/publisher
+[937.982s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/publisher/Publisher.hpp
+[937.982s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/object
+[937.982s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/object/XRCEObject.hpp
+[937.982s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/message
+[937.982s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/message/OutputMessage.hpp
+[937.982s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/message/Packet.hpp
+[937.982s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/message/InputMessage.hpp
+[937.982s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport
+[937.983s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/TransportRc.hpp
+[937.983s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/endpoint
+[937.983s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CustomEndPoint.hpp
+[937.983s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/endpoint/MultiSerialEndPoint.hpp
+[937.983s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv4EndPoint.hpp
+[937.983s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CanEndPoint.hpp
+[937.983s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv6EndPoint.hpp
+[937.983s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/endpoint/SerialEndPoint.hpp
+[937.983s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/udp
+[937.983s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentLinux.hpp
+[937.983s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentWindows.hpp
+[937.984s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentWindows.hpp
+[937.984s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentLinux.hpp
+[937.984s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/util
+[937.984s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceLinux.hpp
+[937.984s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceWindows.hpp
+[937.985s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/Server.hpp
+[937.985s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/discovery
+[937.985s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerLinux.hpp
+[937.985s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerWindows.hpp
+[937.985s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServer.hpp
+[937.986s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/tcp
+[937.986s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentLinux.hpp
+[937.986s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPConnection.hpp
+[937.986s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPServerBase.hpp
+[937.986s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentWindows.hpp
+[937.986s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentWindows.hpp
+[937.987s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentLinux.hpp
+[937.987s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/SessionManager.hpp
+[937.987s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/stream_framing
+[937.987s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/stream_framing/StreamFramingProtocol.hpp
+[937.987s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/p2p
+[937.987s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscoverer.hpp
+[937.988s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscovererLinux.hpp
+[937.988s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/serial
+[937.988s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/serial/SerialAgentLinux.hpp
+[937.988s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/serial/PseudoTerminalAgentLinux.hpp
+[937.988s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/serial/TermiosAgentLinux.hpp
+[937.989s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiTermiosAgentLinux.hpp
+[937.989s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/serial/baud_rate_table_linux.h
+[937.989s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiSerialAgentLinux.hpp
+[937.989s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/custom
+[937.989s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/custom/CustomAgent.hpp
+[937.989s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/can
+[937.989s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/transport/can/CanAgentLinux.hpp
+[937.989s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/p2p
+[937.990s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/p2p/InternalClientManager.hpp
+[937.990s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/p2p/InternalClient.hpp
+[937.990s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/types
+[937.990s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/types/SubMessageHeader.hpp
+[937.990s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/types/MessageHeader.hpp
+[937.991s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/types/XRCETypes.hpp
+[937.991s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/types/Optional.hpp
+[937.991s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/types/TopicPubSubType.hpp
+[937.991s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/datareader
+[937.991s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/datareader/DataReader.hpp
+[937.992s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/utils
+[937.992s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/utils/SeqNum.hpp
+[937.992s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/utils/Functions.hpp
+[937.992s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/utils/TokenBucket.hpp
+[937.992s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/utils/SharedMutex.hpp
+[937.992s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/utils/SharedMutexPriority.hpp
+[937.992s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/utils/Conversion.hpp
+[937.992s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/utils/Time.hpp
+[937.993s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/utils/ArgumentParser.hpp
+[937.993s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/utils/Color.hpp
+[937.994s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets.cmake
+[937.994s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets-release.cmake
+[937.995s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/uxr/agent/config.hpp
+[937.995s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/microxrcedds_agent/LICENSE
+[937.996s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfig.cmake
+[937.996s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfigVersion.cmake
+[937.997s] -- Up-to-date: /home/karthikkrazy/rcvros2/install/micro_ros_agent
+[937.997s] -- Up-to-date: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include
+[937.997s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog
+[937.997s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/pattern_formatter.h
+[937.998s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt
+[937.998s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/fmt.h
+[937.998s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled
+[937.998s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/args.h
+[937.998s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/core.h
+[937.999s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/ostream.h
+[937.999s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/format.h
+[937.999s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/xchar.h
+[938.000s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/locale.h
+[938.000s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/color.h
+[938.001s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/format-inl.h
+[938.004s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/ranges.h
+[938.005s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/os.h
+[938.006s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/compile.h
+[938.006s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/chrono.h
+[938.008s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bundled/printf.h
+[938.009s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/bin_to_hex.h
+[938.009s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/xchar.h
+[938.009s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/compile.h
+[938.010s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/chrono.h
+[938.010s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fmt/ostr.h
+[938.010s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/cfg
+[938.011s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/cfg/argv.h
+[938.011s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/cfg/helpers-inl.h
+[938.011s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/cfg/env.h
+[938.011s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/cfg/helpers.h
+[938.012s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/async.h
+[938.012s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/logger.h
+[938.012s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/formatter.h
+[938.012s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/async_logger.h
+[938.013s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/spdlog-inl.h
+[938.013s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/version.h
+[938.013s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/pattern_formatter-inl.h
+[938.015s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/tweakme.h
+[938.015s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks
+[938.015s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/win_eventlog_sink.h
+[938.016s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/base_sink-inl.h
+[938.016s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/wincolor_sink.h
+[938.016s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/rotating_file_sink.h
+[938.017s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/null_sink.h
+[938.017s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/stdout_color_sinks-inl.h
+[938.017s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/msvc_sink.h
+[938.018s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/stdout_color_sinks.h
+[938.018s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/wincolor_sink-inl.h
+[938.018s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/base_sink.h
+[938.019s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/stdout_sinks-inl.h
+[938.019s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/stdout_sinks.h
+[938.019s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/android_sink.h
+[938.019s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/sink-inl.h
+[938.020s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/ostream_sink.h
+[938.020s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/hourly_file_sink.h
+[938.021s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/systemd_sink.h
+[938.021s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/ringbuffer_sink.h
+[938.021s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/ansicolor_sink.h
+[938.022s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/qt_sinks.h
+[938.022s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/ansicolor_sink-inl.h
+[938.022s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/basic_file_sink.h
+[938.023s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/syslog_sink.h
+[938.023s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/dist_sink.h
+[938.023s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/sink.h
+[938.024s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/basic_file_sink-inl.h
+[938.024s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/daily_file_sink.h
+[938.024s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/rotating_file_sink-inl.h
+[938.025s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/mongo_sink.h
+[938.025s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/dup_filter_sink.h
+[938.025s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/sinks/tcp_sink.h
+[938.026s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/logger-inl.h
+[938.026s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/spdlog.h
+[938.026s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/common.h
+[938.026s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/async_logger-inl.h
+[938.027s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/stopwatch.h
+[938.027s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details
+[938.027s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/registry.h
+[938.027s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/tcp_client.h
+[938.027s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/backtracer-inl.h
+[938.028s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/null_mutex.h
+[938.028s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/file_helper-inl.h
+[938.028s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/thread_pool.h
+[938.028s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/windows_include.h
+[938.029s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/log_msg_buffer.h
+[938.029s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/log_msg.h
+[938.029s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/periodic_worker-inl.h
+[938.029s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/mpmc_blocking_q.h
+[938.030s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/log_msg-inl.h
+[938.030s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/registry-inl.h
+[938.030s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/circular_q.h
+[938.031s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/periodic_worker.h
+[938.031s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/backtracer.h
+[938.031s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/thread_pool-inl.h
+[938.031s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/os.h
+[938.032s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/console_globals.h
+[938.032s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/synchronous_factory.h
+[938.032s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/tcp_client-windows.h
+[938.032s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/log_msg_buffer-inl.h
+[938.033s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/os-inl.h
+[938.033s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/file_helper.h
+[938.034s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/details/fmt_helper.h
+[938.034s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/fwd.h
+[938.034s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/include/spdlog/common-inl.h
+[938.035s] -- Up-to-date: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib
+[938.035s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/cmake
+[938.035s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/cmake/spdlog
+[938.035s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfig.cmake
+[938.035s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigTargets-release.cmake
+[938.035s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigVersion.cmake
+[938.036s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigTargets.cmake
+[938.036s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/pkgconfig
+[938.036s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/pkgconfig/spdlog.pc
+[938.037s] -- Installing: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/libspdlog.a
+[938.052s] [ 50%] [34m[1mCompleted 'xrceagent'[0m
+[938.101s] [ 50%] Built target xrceagent
+[938.124s] [ 56%] [34m[1mCreating directories for 'micro_ros_agent'[0m
+[938.145s] [ 62%] [34m[1mNo download step for 'micro_ros_agent'[0m
+[938.172s] [ 68%] [34m[1mNo update step for 'micro_ros_agent'[0m
+[938.197s] [ 75%] [34m[1mNo patch step for 'micro_ros_agent'[0m
+[938.221s] [ 81%] [34m[1mPerforming configure step for 'micro_ros_agent'[0m
+[938.228s] loading initial cache file /home/karthikkrazy/rcvros2/build/micro_ros_agent/micro_ros_agent-prefix/tmp/micro_ros_agent-cache-.cmake
+[938.242s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[938.431s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[938.530s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[938.702s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[938.713s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[938.832s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[938.833s] -- Found Threads: TRUE  
+[938.851s] -- Found rosidl_cmake: 4.6.7 (/opt/ros/jazzy/share/rosidl_cmake/cmake)
+[938.855s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[938.871s] -- Found fastrtps_cmake_module: 3.6.3 (/opt/ros/jazzy/share/fastrtps_cmake_module/cmake)
+[938.874s] -- Found rmw_dds_common: 3.1.1 (/opt/ros/jazzy/share/rmw_dds_common/cmake)
+[938.938s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[938.960s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[938.973s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[939.005s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[939.038s] -- Found rmw_fastrtps_shared_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_shared_cpp/cmake)
+[939.075s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[939.083s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[939.087s] -- Found ament_cmake_gtest: 2.5.6 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[939.094s] -- Found micro_ros_msgs: 1.0.0 (/opt/ros/jazzy/share/micro_ros_msgs/cmake)
+[939.224s] -- Configuring done (1.0s)
+[939.234s] -- Generating done (0.0s)
+[939.236s] -- Build files have been written to: /home/karthikkrazy/rcvros2/build/micro_ros_agent
+[939.257s] [ 87%] [34m[1mPerforming build step for 'micro_ros_agent'[0m
+[939.302s] [ 16%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_manager.cpp.o[0m
+[939.303s] [ 50%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/Agent.cpp.o[0m
+[939.304s] [ 50%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/main.cpp.o[0m
+[939.304s] [ 66%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_typesupport.cpp.o[0m
+[939.307s] [ 83%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/utils/demangle.cpp.o[0m
+[945.775s] [100%] [32m[1mLinking CXX executable micro_ros_agent[0m
+[946.854s] [100%] Built target micro_ros_agent
+[946.895s] [34m[1mNo install step for 'micro_ros_agent'[0m
+[946.939s] [34m[1mCompleted 'micro_ros_agent'[0m
+[946.982s] Built target micro_ros_agent
+[947.544s] Invoked command in '/home/karthikkrazy/rcvros2/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karthikkrazy/rcvros2/build/micro_ros_agent -- -j8 -l8
+[947.845s] Invoking command in '/home/karthikkrazy/rcvros2/build/micro_ros_agent': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karthikkrazy/rcvros2/build/micro_ros_agent
+[947.921s] -- Install configuration: ""
+[947.921s] -- Execute custom install script
+[947.922s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/ament_index/resource_index/package_run_dependencies/micro_ros_agent
+[947.922s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/ament_index/resource_index/parent_prefix_path/micro_ros_agent
+[947.925s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.sh
+[947.938s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.dsv
+[947.954s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/environment/path.sh
+[947.977s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/environment/path.dsv
+[947.992s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/local_setup.bash
+[948.007s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/local_setup.sh
+[948.027s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/local_setup.zsh
+[948.045s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/local_setup.dsv
+[948.063s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/package.dsv
+[948.078s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/ament_index/resource_index/packages/micro_ros_agent
+[948.104s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/cmake/ament_cmake_export_dependencies-extras.cmake
+[948.122s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig.cmake
+[948.137s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig-version.cmake
+[948.153s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/package.xml
+[948.174s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent
+[948.192s] -- Symlinking: /home/karthikkrazy/rcvros2/install/micro_ros_agent/share/micro_ros_agent/launch/micro_ros_agent_launch.py
+[948.232s] Invoked command in '/home/karthikkrazy/rcvros2/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karthikkrazy/rcvros2/build/micro_ros_agent

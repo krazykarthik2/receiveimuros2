@@ -1,0 +1,38 @@
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found imu_filter_madgwick: 2.1.5 (/opt/ros/jazzy/share/imu_filter_madgwick/cmake)
+-- Found robot_state_publisher: 3.3.3 (/opt/ros/jazzy/share/robot_state_publisher/cmake)
+-- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+-- Configuring done (1.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/karthikkrazy/rcvros2/build/imu_viz
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/launch/imu_viz.launch.py
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/urdf/imu.urdf.xacro
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/rviz/imu_view.rviz
+-- Symlinking: /home/karthikkrazy/rcvros2/install/imu_viz/lib/imu_viz/imu_to_odom.py
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/ament_index/resource_index/package_run_dependencies/imu_viz
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/ament_index/resource_index/parent_prefix_path/imu_viz
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/path.sh
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/path.dsv
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.bash
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.sh
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.zsh
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.dsv
+-- Symlinking: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/package.dsv
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/ament_index/resource_index/packages/imu_viz
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/cmake/imu_vizConfig.cmake
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/cmake/imu_vizConfig-version.cmake
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/package.xml

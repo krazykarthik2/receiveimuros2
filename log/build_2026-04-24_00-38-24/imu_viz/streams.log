@@ -1,0 +1,42 @@
+[0.024s] Invoking command in '/home/karthikkrazy/rcvros2/build/imu_viz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karthikkrazy/rcvros2/build/imu_viz -- -j8 -l8
+[0.824s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.110s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.147s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.200s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.217s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.267s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.292s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.405s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.408s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.496s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.593s] -- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.665s] -- Found imu_filter_madgwick: 2.1.5 (/opt/ros/jazzy/share/imu_filter_madgwick/cmake)
+[1.669s] -- Found robot_state_publisher: 3.3.3 (/opt/ros/jazzy/share/robot_state_publisher/cmake)
+[1.897s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[2.014s] -- Configuring done (1.2s)
+[2.033s] -- Generating done (0.0s)
+[2.039s] -- Build files have been written to: /home/karthikkrazy/rcvros2/build/imu_viz
+[2.065s] Invoked command in '/home/karthikkrazy/rcvros2/build/imu_viz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karthikkrazy/rcvros2/build/imu_viz -- -j8 -l8
+[2.074s] Invoking command in '/home/karthikkrazy/rcvros2/build/imu_viz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karthikkrazy/rcvros2/build/imu_viz
+[2.081s] -- Install configuration: ""
+[2.081s] -- Execute custom install script
+[2.081s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/launch/imu_viz.launch.py
+[2.082s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/urdf/imu.urdf.xacro
+[2.082s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/rviz/imu_view.rviz
+[2.082s] -- Symlinking: /home/karthikkrazy/rcvros2/install/imu_viz/lib/imu_viz/imu_to_odom.py
+[2.092s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/ament_index/resource_index/package_run_dependencies/imu_viz
+[2.092s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/ament_index/resource_index/parent_prefix_path/imu_viz
+[2.092s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/ament_prefix_path.sh
+[2.092s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/ament_prefix_path.dsv
+[2.092s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/path.sh
+[2.092s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/path.dsv
+[2.092s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.bash
+[2.093s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.sh
+[2.093s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.zsh
+[2.093s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.dsv
+[2.093s] -- Symlinking: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/package.dsv
+[2.106s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/ament_index/resource_index/packages/imu_viz
+[2.106s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/cmake/imu_vizConfig.cmake
+[2.106s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/cmake/imu_vizConfig-version.cmake
+[2.106s] -- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/package.xml
+[2.107s] Invoked command in '/home/karthikkrazy/rcvros2/build/imu_viz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karthikkrazy/rcvros2/build/imu_viz

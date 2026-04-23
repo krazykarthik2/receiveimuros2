@@ -1,0 +1,21 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/launch/imu_viz.launch.py
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/urdf/imu.urdf.xacro
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/rviz/imu_view.rviz
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/lib/imu_viz/imu_to_odom.py
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/ament_index/resource_index/package_run_dependencies/imu_viz
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/ament_index/resource_index/parent_prefix_path/imu_viz
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/path.sh
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/environment/path.dsv
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.bash
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.sh
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.zsh
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/local_setup.dsv
+-- Symlinking: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/package.dsv
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/ament_index/resource_index/packages/imu_viz
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/cmake/imu_vizConfig.cmake
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/cmake/imu_vizConfig-version.cmake
+-- Up-to-date symlink: /home/karthikkrazy/rcvros2/install/imu_viz/share/imu_viz/package.xml

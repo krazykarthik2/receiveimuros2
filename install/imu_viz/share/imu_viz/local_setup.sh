@@ -1,0 +1,1 @@
+/home/karthikkrazy/rcvros2/build/imu_viz/ament_cmake_environment_hooks/local_setup.sh
